@@ -1,10 +1,5 @@
 {
-  "appId": "com.fatec.kioferta",
-  "appName": "kioferta",
-  "webDir": "dist",
-  "plugins": {
-    "SplashScreen": {
-      "launchAutoHide": false
-    }
-  }
+  "appId": "br.edu.fatec.meunomeecomum",
+  "appName": "Meu nome é comum?",
+  "webDir": "dist"
 }

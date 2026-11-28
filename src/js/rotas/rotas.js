@@ -1,17 +1,15 @@
-import buscar from '../paginas/buscar.js'
-import enviar from '../paginas/enviar.js'
-import mapa from '../paginas/mapa.js'
-import favorito from '../paginas/favorito.js'
-import conta from '../paginas/conta.js'
-import produtos from '../paginas/produtos/produtos.js'
+import home from '../paginas/home/home.js'
+import detalhe from '../paginas/detalhe/detalhe.js'
+import favoritos from '../paginas/favoritos/favoritos.js'
+import resultados from '../paginas/resultados/resultados.js'
+import sobre from '../paginas/sobre/sobre.js'
 
-const mapaDeRotas = [
-    buscar,
-    mapa,
-    enviar,
-    favorito,
-    conta,
-    produtos
-];
+const mapaderotas = [
+    home,
+    favoritos,
+    sobre,
+    resultados,
+    detalhe
+]
 
-export { mapaDeRotas };
+export { mapaderotas }
