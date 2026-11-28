@@ -1,0 +1,6 @@
+.favoritos-lista {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-ms);
+    list-style: none;
+}
