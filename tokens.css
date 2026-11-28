@@ -1,0 +1,28 @@
+:root{
+    --branco: #fff;
+    --preto: #000;
+    --cor-primaria: #1E90FF;
+    --cor-primaria-escura: #1b70c5;
+    --cor-secundaria: #f0f0f0;
+    --cor-terciaria: #929191;
+    --cor-texto-secundario: #535353;
+
+    --cor-sombra-cartao: rgba(0, 0, 0, 0.04);
+    --cor-sombra-cartao-hover: rgba(30, 144, 255, 0.12);
+    --cor-fundo-categoria: rgba(30, 144, 255, 0.1);
+
+    --largura-app: 23.75rem;
+    --altura-menu: 4.375rem;
+    --espaco-topo: max(var(--safe-area-inset-top, 0px), env(safe-area-inset-top, 0px));
+    --espaco-rodape: max(var(--safe-area-inset-bottom, 0px), env(safe-area-inset-bottom, 0px));
+
+    --space-xs: 3px;
+    --space-s: 5px;
+    --space-ms: 10px;
+    --space-m: 15px;
+    --space-ml: 20px;
+    --space-l: 26px;
+    --space-xl: 30px;
+    --space-xxl: 50px;
+
+}

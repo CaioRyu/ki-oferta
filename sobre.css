@@ -1,0 +1,7 @@
+.sobre p {
+    line-height: 1.5;
+}
+
+.sobre a {
+    color: var(--cor-primaria-escura);
+}
